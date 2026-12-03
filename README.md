@@ -14,6 +14,9 @@
   <a href="https://github.com/pandey-raghvendra/osmo">
     <img src="https://img.shields.io/badge/OSMO-06d6a0?style=flat&logoColor=white"/>
   </a>
+  <a href="https://github.com/pandey-raghvendra/doppel">
+    <img src="https://img.shields.io/badge/doppel-06d6a0?style=flat&logoColor=white"/>
+  </a>
 </p>
 
 ---
@@ -24,8 +27,9 @@ I build infrastructure that's reliable, automated, and developer-friendly — fr
 
 Currently focused on:
 
-- **[InfraSketch](https://infrasketch.cloud)** — browser-based tool that turns Terraform, Terragrunt, and docker-compose configs into architecture diagrams instantly. No install, no account.
-- **[osmo](https://github.com/pandey-raghvendra/osmo)** — CLI that detects Terraform drift and rewrites `.tf` files so config follows reality. Provenance-traced, verify-with-rollback, CI-ready JSON output.
+- **[InfraSketch](https://infrasketch.cloud)** — browser-based tool that turns 8 IaC formats (Terraform HCL/plan JSON, Terragrunt, CloudFormation, CDK, Pulumi, Kubernetes, docker-compose) into architecture diagrams instantly. ~1,000 monthly users. No install, no account.
+- **[osmo](https://github.com/pandey-raghvendra/osmo)** — Go CLI that detects Terraform/OpenTofu drift and rewrites `.tf` files so config follows reality. Security-aware triage, verify-with-rollback, CI-ready JSON output.
+- **[doppel](https://github.com/pandey-raghvendra/doppel)** — local-first redaction proxy for AI coding agents. Masks GUIDs, IPs, and PII before requests reach the LLM, restores real values before commands run.
 
 ---
 
@@ -33,22 +37,32 @@ Currently focused on:
 
 | Layer | Tools |
 |---|---|
-| **Cloud** | AWS (EKS, Fargate, EC2, RDS, S3, IAM, CloudWatch) |
-| **Containers** | Kubernetes, Docker, Helm, Kustomize |
-| **Service Mesh** | Istio, Consul |
-| **IaC** | Terraform, CloudFormation |
-| **CI/CD** | ArgoCD, GitHub Actions, Jenkins |
-| **Observability** | Prometheus, Grafana, ELK/EFK, CloudWatch |
-| **Scripting** | Python, Bash, Go |
+| **Cloud** | AWS (EKS, EC2, Fargate, RDS, DynamoDB, Lambda, S3, IAM, VPC, CloudWatch) · Azure (App Service, Function Apps, Key Vault, SQL Database, Monitor) |
+| **Containers** | Kubernetes (EKS + self-managed kubeadm/kubespray), Docker, Helm, Kustomize |
+| **Service Mesh** | Istio (Tetrate + OSS), Consul |
+| **IaC** | Terraform (Cloud, private registry), Ansible, CloudFormation |
+| **CI/CD** | ArgoCD, Harness, GitHub Actions, Azure DevOps, Jenkins, Atlantis |
+| **Messaging & Data** | Kafka, RabbitMQ, PostgreSQL, Redis, Elasticsearch |
+| **Observability** | Prometheus, Grafana, Thanos, ELK/EFK, Datadog, OpenTelemetry, Jaeger |
+| **Security** | SonarQube, Tenable, Key Vault, RBAC |
+| **Languages** | Python, Go, Bash, PowerShell |
 
 ---
 
 ### Production Highlights
 
-- Migrated service mesh Consul → Istio across **100 services**, zero downtime
-- Led EKS cluster upgrades across multiple environments
-- Built CI/CD pipelines serving **120+ microservices**
-- Designed observability stack monitoring production workloads at scale
+- Operate a **150-node production EKS cluster** at **99.95% availability**; v1.29 → v1.30 upgrade with only 5 min downtime
+- Migrated **100+ microservices** from EC2 to EKS with zero customer-facing downtime; Consul → Istio service mesh migration
+- Refactored **600+ CI/CD pipelines** into standardized YAML templates across 10 client teams
+- Leading migration of **90+ on-prem apps** to Azure across a multi-tenant hub-and-spoke estate
+- Cut AWS costs **40%** through FinOps-driven rightsizing
+- Built Prometheus/Grafana/Thanos observability — **MTTR −35%, MTTD −30%**
+
+---
+
+### Certifications
+
+CKA (Certified Kubernetes Administrator) · HashiCorp Terraform Associate · Red Hat Certified OpenShift Administrator · Splunk Enterprise Security
 
 ---
 
@@ -56,14 +70,15 @@ Currently focused on:
 
 | Project | What it does |
 |---|---|
-| **[osmo](https://github.com/pandey-raghvendra/osmo)** | Terraform drift absorber — rewrites `.tf` to match reality, with provenance tracing, verify+rollback, and CI JSON output |
-| [infrasketch.cloud](https://infrasketch.cloud) | Terraform → architecture diagram, in the browser |
+| **[osmo](https://github.com/pandey-raghvendra/osmo)** | Terraform drift absorber — rewrites `.tf` to match reality, with security-aware triage, verify+rollback, and CI JSON output |
+| **[doppel](https://github.com/pandey-raghvendra/doppel)** | Redaction proxy keeping secrets and PII out of AI coding agent context |
+| [infrasketch.cloud](https://infrasketch.cloud) | IaC → architecture diagram, in the browser. GitHub Action, npm CLI, and MCP server included |
 | [wordpress-fargate](https://github.com/pandey-raghvendra/wordpress-fargate) | Terraform modules for WordPress on AWS Fargate |
 | [wordpress-docker](https://github.com/pandey-raghvendra/wordpress-docker) | Dockerized WordPress with Jenkins CI/CD + CodeDeploy |
 
 ---
 
 <p align="center">
-  Open to DevOps · SRE · Platform Engineering roles &amp;nbsp;·&amp;nbsp; India · Remote<br/>
+  Open to DevOps · SRE · Platform Engineering roles &nbsp;·&nbsp; India · Remote<br/>
   <a href="https://www.linkedin.com/in/raghvendra-pandey-er">LinkedIn</a>
 </p>
